@@ -27,13 +27,13 @@ DIEGO-ZULU-17/Platzi_Git_Github
 
 ### ⚡ Recent Activity
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [DIEGO-ZULU-17/Proyecto_Tienda_Latam](https://github.com/DIEGO-ZULU-17/Proyecto_Tienda_Latam)<br>
+1. ⬆️ Pushed undefined commit(s) to [DIEGO-ZULU-17/curso_Azure_AZ-900](https://github.com/DIEGO-ZULU-17/curso_Azure_AZ-900)<br>
 2. ⬆️ Pushed undefined commit(s) to [DIEGO-ZULU-17/Proyecto_Tienda_Latam](https://github.com/DIEGO-ZULU-17/Proyecto_Tienda_Latam)<br>
 3. ⬆️ Pushed undefined commit(s) to [DIEGO-ZULU-17/Proyecto_Tienda_Latam](https://github.com/DIEGO-ZULU-17/Proyecto_Tienda_Latam)<br>
 4. ⬆️ Pushed undefined commit(s) to [DIEGO-ZULU-17/Proyecto_Tienda_Latam](https://github.com/DIEGO-ZULU-17/Proyecto_Tienda_Latam)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update--> 
-Last Updated: Monday, December 14th, 2026, 2:47:01 AM
+Last Updated: Tuesday, December 15th, 2026, 9:00:54 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 
